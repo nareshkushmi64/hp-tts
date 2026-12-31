@@ -7,7 +7,7 @@
 HP TTS is a text-to-speech engine for Android, built on the popular Eloquence TTS voice. Install it, choose it once as your engine, and every app that speaks will use it. Fully offline, no account, no fuss. 😎
 
 ## 🌍 Twelve languages
-HP TTS speaks twelve languages: US English, British English, Spanish from Spain, Spanish from Latin America, French, French from Canada, German, Italian, Japanese, Polish, Finnish and Brazilian Portuguese. Choose any of them in your phone's text-to-speech settings, and an app that asks for one of them gets it on its own.
+HP TTS speaks twelve languages: English (United States), English (United Kingdom), Spanish (Spain), Spanish (Mexico), French (France), French (Canada), German (Germany), Italian (Italy), Japanese (Japan), Polish (Poland), Finnish (Finland) and Portuguese (Brazil). These are the names you will see in your phone's text-to-speech settings, and an app that asks for one of them gets it on its own.
 
 ## 🎧 Made for screen reader users
 - Emoji are spoken with their full name instead of being skipped or cut short, including country flags, emoji that join several people together, and emoji with different skin tones.
